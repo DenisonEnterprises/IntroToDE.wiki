@@ -20,6 +20,8 @@ There are also a few ways to install Git on Windows. The most official build is 
 ### MacOS
 Go to `http://git-scm.com/download/mac`. Download the installer and have at it! Easy peasy.
 
+Sometimes MacOS gets a bit cranky and tells you to do stuff with XCode...if that's the case, just do what it tells you. XCode is a pretty big install so it could take a bit of time...it's worth it.
+
 ### Linux
 This one is a bit tougher. Installing Git depends on your distro to some extent. For example, if you're on Debian (yay Kali & Ubuntu!) you can use `apt-get` which is a wonderful tool for downloading things on Linux. If you're on a Fedora distro, which I'm admittedly less familiar with, you can run `sudo dnf install git-all` and you should be gucci.
 
@@ -29,3 +31,27 @@ If neither of those work for you, go [here](http://git-scm.com/download/linux). 
 Get out of here. We don't need you with your FreeBSD or whatever. Shoo!
 
 ### Note: if you absolutely **hate** using CLIs, I recommend [SourceTree](https://www.sourcetreeapp.com/) as a pretty decent GUI.
+
+## I Have Git...Now What?
+Great! I'm so proud of you. Now comes the fun stuff. You get to work with our projects now. DE has worked on several tech projects throughout the years––the Bandersnatch, DE Care Boxes, a Catering Calendar, an UberEats-esque project called DEats––we have lots here. Go ahead and head to the [DE repo](https://github.com/DenisonEnterprises) and select a project that looks interesting to you. If you've been assigned a project already, click on that project to save yourself some time in the future.
+
+### The Main Git Commands
+Like I mentioned before, Git is an incredibly powerful source management tool. You can `bisect` or `stash` or `rebase` or `merge` branches...however, as it turns out, many amateur Git-peeps don't really do this. For many, they'll only use four main commands:
+```
+MacBookPro:~ DEdev$ git add .
+MacBookPro:~ DEdev$ git commit -m "I changed stuff"
+MacBookPro:~ DEdev$ git push origin master
+```
+and then...
+```
+MacBookPro:~ DEdev$ git pull origin master
+```
+
+In fact, we did this for our team when it was just one person working on a project. However, our projects have become larger and we have more people to look things over––so we shall!
+
+### Git Commands' and Terms' Meanings
+* `master` - The main branch. A branch is a version (Ah! Version control!) of your codebase. Master typically holds the most up-to-date version of a project. For our purposes, this should not be edited directly...
+* `git clone` - A way to copy an existing Git repo to your local machine. For example, to get the Bandersnatch repo on your computer, you might run `git clone https://github.com/DenisonEnterprises/snatch.git`.
+* `git commit` - Probably the single most important Git command. Committing allows you to submit changes to a repo with a little message (a commit message) saying what you did. When committed, these changes only take effect locally.
+* `git add` - A command all Git-users will use. `add` allows you to, as the name would suggest, add files to your content queue for the next commit. Because of this, you can be selective with which files you'd like to add to a commit.
+* `git push [branch] [repo]` - pushing allows you to share your committed changes with a remote (or non-local) repo. The branch and repo sections aren't always necessary...you can set a default upstream to always send them to.
