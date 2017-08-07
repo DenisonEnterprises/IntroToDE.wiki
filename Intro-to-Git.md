@@ -28,4 +28,4 @@ If neither of those work for you, go [here](http://git-scm.com/download/linux). 
 ### I don't run one of these OSs because I'm a hipster
 Get out of here. We don't need you with your FreeBSD or whatever. Shoo!
 
-### Note: if you absolutely **hate** using CLIs, I recommend [SourceTree](https://www.sourcetreeapp.com/) as a pretty decent GUI interface.
+### Note: if you absolutely **hate** using CLIs, I recommend [SourceTree](https://www.sourcetreeapp.com/) as a pretty decent GUI.
