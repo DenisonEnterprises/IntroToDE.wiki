@@ -1,4 +1,3 @@
-# Working with Git
 It's not that bad...I swear.
 
 ## Intro
