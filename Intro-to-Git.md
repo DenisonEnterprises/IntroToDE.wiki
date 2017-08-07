@@ -54,4 +54,8 @@ In fact, we did this for our team when it was just one person working on a proje
 * `git clone` - A way to copy an existing Git repo to your local machine. For example, to get the Bandersnatch repo on your computer, you might run `git clone https://github.com/DenisonEnterprises/snatch.git`.
 * `git commit` - Probably the single most important Git command. Committing allows you to submit changes to a repo with a little message (a commit message) saying what you did. When committed, these changes only take effect locally.
 * `git add` - A command all Git-users will use. `add` allows you to, as the name would suggest, add files to your content queue for the next commit. Because of this, you can be selective with which files you'd like to add to a commit.
-* `git push [branch] [repo]` - pushing allows you to share your committed changes with a remote (or non-local) repo. The branch and repo sections aren't always necessary...you can set a default upstream to always send them to.
+* `git push [branch] [repo]` - Pushing allows you to share your committed changes with a remote (or non-local) repo. The branch and repo sections aren't always necessary...you can set a default upstream to always send them to.
+* `git merge` - Occasionally you'll run into the issue that someone else is editing the same file and around the same lines as you...uh oh, how does the machine know which changes should remain?!? You merge and then deal with the merge conflicts.
+* `git pull [branch] [repo]` - Pulling allows you to bring remote changes to your local machine. If someone else makes changes and pushes them and they get merged, you'll have to pull to get the most recent version of the codebase.
+* `git rebase [branch]` - This is an easy way to update the current branch you're working on if you are a bit behind. Similar to and easier than merging in a lot of cases.
+* `HEAD` - `HEAD` is basically just a pointer to the current "working space" in the repo.
