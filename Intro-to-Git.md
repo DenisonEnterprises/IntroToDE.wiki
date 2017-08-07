@@ -59,3 +59,5 @@ In fact, we did this for our team when it was just one person working on a proje
 * `git pull [branch] [repo]` - Pulling allows you to bring remote changes to your local machine. If someone else makes changes and pushes them and they get merged, you'll have to pull to get the most recent version of the codebase.
 * `git rebase [branch]` - This is an easy way to update the current branch you're working on if you are a bit behind. Similar to and easier than merging in a lot of cases.
 * `HEAD` - `HEAD` is basically just a pointer to the current "working space" in the repo.
+
+Now you know some Git commands 'n stuff! I know...it's a lot, but it gets easier with time and a bit of use.
