@@ -1,1 +1,0 @@
-Welcome to DE (or welcome back if you're a seasoned veteran looking for some easy documentation. Go ahead and follow through this Wiki to become a DE software creating machine.
