@@ -28,7 +28,7 @@ This one is a bit tougher. Installing Git depends on your distro to some extent.
 If neither of those work for you, go [here](http://git-scm.com/download/linux). It should be able to help...hopefully.
 
 ### I don't run one of these OSs because I'm a hipster
-Get out of here. We don't need you with your FreeBSD or whatever. Shoo!
+Get out of here. We don't need you with your FreeBSD or whatever. Shoo! Honestly though, there's probably a tutorial online for installing on a different setup. Just use the Google machine.
 
 ### Note: if you absolutely **hate** using CLIs, I recommend [SourceTree](https://www.sourcetreeapp.com/) as a pretty decent GUI.
 
@@ -50,7 +50,9 @@ MacBookPro:~ DEdev$ git pull origin master
 In fact, we did this for our team when it was just one person working on a project. However, our projects have become larger and we have more people to look things over––so we shall!
 
 ### Git Commands' and Terms' Meanings
+* Repository - A project on GitHub. A place where all of the code for one thing is stored. Often referred to as "repo".
 * `master` - The main branch. A branch is a version (Ah! Version control!) of your codebase. Master typically holds the most up-to-date version of a project. For our purposes, this should not be edited directly...
+* Issue - as you could probably guess, an issue is something wrong in a project. They can be filed on GitHub under specific repos by clicking on the "Issues" tab and then clicking "New issue"
 * `git clone` - A way to copy an existing Git repo to your local machine. For example, to get the Bandersnatch repo on your computer, you might run `git clone https://github.com/DenisonEnterprises/snatch.git`.
 * `git commit` - Probably the single most important Git command. Committing allows you to submit changes to a repo with a little message (a commit message) saying what you did. When committed, these changes only take effect locally.
 * `git add` - A command all Git-users will use. `add` allows you to, as the name would suggest, add files to your content queue for the next commit. Because of this, you can be selective with which files you'd like to add to a commit.
@@ -61,3 +63,38 @@ In fact, we did this for our team when it was just one person working on a proje
 * `HEAD` - `HEAD` is basically just a pointer to the current "working space" in the repo.
 
 Now you know some Git commands 'n stuff! I know...it's a lot, but it gets easier with time and a bit of use.
+
+### DenEn Git Guidelines
+* Master should always be deployable. Test your code thoroughly before opening a PR (I'll get to this) to merge to master.
+* Create branches off of master for feature and bugfix work.
+* Always rebase (and merge if needed) before issuing a pull request.
+* Ensure that files containing sensitive information (password, emails, dnumbers, etc) are omitted via the `.gitignore` file. This _has_ cause problems in the past.
+
+## Common Git Tasks
+### Create A Fork
+You'll need to do this before you can start to contribute to a repo!
+```
+
+```
+
+### Add an upstream to the org repo
+
+### Update your fork
+
+### Create a new branch
+
+### See branch status
+
+### Issuing a Pull Request (PR)
+
+### Squash commits before issuing a Pull Request
+
+
+## Links
+### Practice Git
+* https://try.github.io/
+* https://github.com/git-game/git-game
+
+### GUIs
+* SourceTree - https://www.sourcetreeapp.com/
+* GitHub - https://desktop.github.com/
