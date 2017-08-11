@@ -100,7 +100,7 @@ MacBookPro:~ DEdev$ git checkout -b <new-branch-name-here-yo>
 ```
 
 ### Issuing a Pull Request (PR)
-Once you've completed fixing an issue or adding a feature (which technically should probably be filed as an issue ¯\_(ツ)_/¯) you should open a PR to have it reviewed by someone on the team and (hopefully) get it merged into master. Once it's approved, it'll be moved to prod! Yay! Woo! You've contributed to a DE project! But first...
+Once you've completed fixing an issue or adding a feature (which technically should probably be filed as an issue `¯\_(ツ)_/¯`) you should open a PR to have it reviewed by someone on the team and (hopefully) get it merged into master. Once it's approved, it'll be moved to prod! Yay! Woo! You've contributed to a DE project! But first...
 1. Update your fork (commits and that stuff)
 2. Checkout your branch that's done and `git rebase master` to ensure you won't run into any problems with merging.
 3. `git push -u <your-github-username> <the-repo>`
