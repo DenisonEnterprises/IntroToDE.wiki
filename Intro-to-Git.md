@@ -73,27 +73,48 @@ Now you know some Git commands 'n stuff! I know...it's a lot, but it gets easier
 ## Common Git Tasks
 ### Create A Fork
 You'll need to do this before you can start to contribute to a repo!
-```
 
-```
+1. Find the repo you want to fork (<a href="https://github.com/DenisonEnterprises">our org</a> should be a good place to start).
+2. Click the Fork icon in the upper right-hand corner to create your own forked repo. This copies the repo from `https://github.com/DenisonEnterprises/<repo>` to `https://github.com/<your_username>/<repo>`
+3. On your forked repo page (again, `https://github.com/<your_username>/<repo>`...this should be visible from your profile) click "Clone and Download" and then copy the `https` link to your clipboard
+4. In a local shell, choose a directory, clone the repo there, set your upstream, and have a party.
 
 ### Add an upstream to the org repo
+After you clone and fork a repo, you'll need an upstream to keep your copy in sync.
+```
+MacBookPro:~ DEdev$ git remote add upstream git@github.com:DenisonEnterprises/<repo-name>.git
+```
 
 ### Update your fork
+```
+# commit your changes on your branch first!
+git checkout master
+git pull upstream master
+git push origin master
+```
 
 ### Create a new branch
-
-### See branch status
+Make sure you do this from master (unless you have a specific reason not to).
+```
+MacBookPro:~ DEdev$ git checkout -b <new-branch-name-here-yo>
+```
 
 ### Issuing a Pull Request (PR)
-
-### Squash commits before issuing a Pull Request
-
+Once you've completed fixing an issue or adding a feature (which technically should probably be filed as an issue ¯\_(ツ)_/¯) you should open a PR to have it reviewed by someone on the team and (hopefully) get it merged into master. Once it's approved, it'll be moved to prod! Yay! Woo! You've contributed to a DE project! But first...
+1. Update your fork (commits and that stuff)
+2. Checkout your branch that's done and `git rebase master` to ensure you won't run into any problems with merging.
+3. `git push -u <your-github-username> <the-repo>`
+4. Visit the DE project repo (not your fork!) on GitHub and notice the little button at the top that says "Open Pull Request". Click that and fill out the following information: 
+   1. Fill in any reviewers (the dev lead should always be included on our projects).
+   2. Add the issue the PR is related to (a link would be nice)
+   3. Describe the what, why, and how of your changes.
+5. Open the PR and wait for approval!
 
 ## Links
 ### Practice Git
 * https://try.github.io/
 * https://github.com/git-game/git-game
+* https://www.codecademy.com/learn/learn-git
 
 ### GUIs
 * SourceTree - https://www.sourcetreeapp.com/
