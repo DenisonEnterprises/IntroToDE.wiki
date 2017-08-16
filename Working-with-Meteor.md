@@ -11,12 +11,12 @@ To get started do the following:
 
 - If you're working in git:
   - move to the directory you want to locally store the webapp in
-  - run `git clone https://github.com/DE-Dev-Team/snatch.git` to clone this git repo to your current directory
-  - once the clone is finished, `cd` into the "snatch" directory
+  - run `git clone https://github.com/DenisonEnterprises/<rep-name-here>.git` to clone this git repo to your current directory
+  - once the clone is finished, `cd` into the "<repo-name>" directory
   - continue to the next section
   
 - If you're downloading a ZIP file:
-  - [Click here](https://github.com/DE-Dev-Team/snatch/archive/master.zip) or go to the repo page and click download zip.
+  - Go to the repo page and click download zip in the upper right-hand corner.
   - Unzip the file
   - `cd` into the unzipped directory
   - continue to the next section
