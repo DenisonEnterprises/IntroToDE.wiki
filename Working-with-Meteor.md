@@ -49,3 +49,13 @@ It seems that Caileigh is probably your best resource for this––Bobby's not 
 Wow, you've made a change to a Meteor app (probably the Snatch project)! Congrats! I knew you could do it!
 
 Now you have to push it to prod so the whole world (mostly just Denidoo) can see it. Well, that might seem like a super difficult task, but it isn't because automation makes things super simple for us!
+
+Here's the quick list:
+* Create a build of the web app - `meteor build <path-to-put-build> --server snatch-2636.nodechef.com:80 --architecture os.linux.x86_64`
+* Log in to NodeChef (get creds from someone who has them)
+* Click on Task Manager
+* Click on Deployments
+* Click on Deployed Apps
+* Cluster Actions
+* Deploy app code
+* Upload the build .tar.gz file you just built
