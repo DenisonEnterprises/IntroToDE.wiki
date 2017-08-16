@@ -7,3 +7,5 @@ If you haven't worked with SQL...do that. SQL is very important if you plan on b
 ### Setting Up A Local Dev Instance
 
 While you're free to use whatever tools work best for you, I've use [MAMP](https://www.mamp.info/en/) in the past and it's always worked exceedingly well. It provides you with the whole LAMP stack and handles all of the annoying stuff for you. Just add a PHP file, configure your DB, and go!
+
+Furthermore, if you're not super comfortable with the CLI for SQL quite yet, MAMP provides phpMyAdmin which is a GUI for working with your MySQL databases! Yay!
