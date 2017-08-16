@@ -31,7 +31,7 @@ There are entire online guides dedicated to this, and I'm not going to write my 
 
 ### Working with MongoDB
 
-It seems that Caileigh is probably your best resource for this--Bobby's not super familiar with NoSQL DBs (although also not oblivious). Here are some quick commands she suggested (for the snatch project specifically):
+It seems that Caileigh is probably your best resource for this––Bobby's not super familiar with NoSQL DBs (although also not oblivious). Here are some quick commands she suggested (for the snatch project specifically):
 
 * `show collections`
 * `db.users.find().pretty()` -- for all users
