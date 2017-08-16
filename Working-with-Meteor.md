@@ -12,7 +12,7 @@ To get started do the following:
 - If you're working in git:
   - move to the directory you want to locally store the webapp in
   - run `git clone https://github.com/DenisonEnterprises/<rep-name-here>.git` to clone this git repo to your current directory
-  - once the clone is finished, `cd` into the "<repo-name-her>" directory
+  - once the clone is finished, `cd` into the `<repo-name>` directory
   - continue to the next section
   
 - If you're downloading a ZIP file:
