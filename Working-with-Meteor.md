@@ -29,6 +29,21 @@ To get started do the following:
 
 There are entire online guides dedicated to this, and I'm not going to write my own. Seek out resources, play with the codebase, and ask lots of questions! The codebase isn't the cleanest (that's an understatement...), so it'd be awesome if you even did simple maintenance/clean-up to learn.
 
+### Working with MongoDB
+
+It seems that Caileigh is probably your best resource for this--Bobby's not super familiar with NoSQL DBs (although also not oblivious). Here are some quick commands she suggested (for the snatch project specifically):
+
+* `show collections`
+* `db.users.find().pretty()` -- for all users
+* `db.users.find({"username": "chmdance"})` -- for finding your account (if know username)
+* `db.users.find({"profile.du": "<stuff-to-find>"})` -- for finding your account (if know email)
+* `db.emailList.insert({"email": "<email-to-insert>", "id": "<id-to-insert-with>"})` -- add user
+* `db.users.remove({"username": "<username-to-remove"})` -- remove user
+* `db.users.update({"username":"<user-to-update>"}, {$set: {"profile.cellNumber":"<num-to-set>"}})` -- modify user
+
+* `db.readyOrders.remove({})` -- removes all orders in collection
+
+
 ### Deployment
 
 Wow, you've made a change to a Meteor app (probably the Snatch project)! Congrats! I knew you could do it!
