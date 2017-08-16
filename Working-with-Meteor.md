@@ -1,0 +1,1 @@
+Meteor is a framework utilizing Node.js as the backend, MongoDB as the DB, and JS as the frontend. It can be used for both mobile and web apps, but we use it primarily for web apps (but have previously compiled to web apps).
